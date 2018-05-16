@@ -1,4 +1,4 @@
-# The exploiting of 4 types or "Rubin Tendencies", "Expectation Types" 
+## The exploiting of 4 types or "Rubin Tendencies", "Expectation Types" 
 
 According to expert in the filed of phychology people can be divided into 4 types based on their attitude towards completion of external and internal promises and obligations. The special quiz was invented to determine the proper type of personality. The application uses the quiz created by Gretchen Rubin. 
 
