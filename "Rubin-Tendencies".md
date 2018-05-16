@@ -3,11 +3,10 @@
 According to expert in the filed of phychology people can be divided into 4 types based on their attitude towards completion of external and internal promises and obligations. The special quiz was invented to determine the proper type of personality. The application uses the quiz created by Gretchen Rubin. 
 
 The direct citation of 4 types by G. Rubin:
-"
-##  Upholders  respond readily to outer and inner expectations [...]
-## Questioners  question all expectations; they’ll meet an expectation if they think it makes sense [...] essentially, they make all expectations into inner expectations
-## Rebels  resist all expectations, outer and inner alike
-## Obligers  meet outer expectations, but struggle to meet expectations they impose on themselves"
+"**Upholders**  respond readily to outer and inner expectations [...]
+**Questioners**  question all expectations; they’ll meet an expectation if they think it makes sense [...] essentially, they make all expectations into inner expectations
+**Rebels ** resist all expectations, outer and inner alike
+**Obligers**  meet outer expectations, but struggle to meet expectations they impose on themselves"
 
 The direct link to the website is given below:
 https://gretchenrubin.com/2014/03/quiz-are-you-an-upholder-a-questioner-a-rebel-or-an-obliger/
